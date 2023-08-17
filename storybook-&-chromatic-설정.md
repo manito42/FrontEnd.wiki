@@ -235,8 +235,6 @@ const meta = {
 # What is Chromatic?
 
 
-![Untitled](Storybook%20Chromatic%20%E1%84%89%E1%85%A5%E1%86%AF%E1%84%8C%E1%85%A5%E1%86%BC%2070ef8bd3bd0f418db6d469cd45411c7d/Untitled%201.png)
-
 `Chromatic` 은 `Storybook` 을 사용할 때 클라우드 기반으로 지속적 배포를 하여 협업을 원활하게 해주는 툴이다. 
 
 [Introduction • Chromatic docs](https://www.chromatic.com/docs/)
