@@ -1,1 +1,1 @@
-dd
+42 Manito Frontend wiki 입니다.
