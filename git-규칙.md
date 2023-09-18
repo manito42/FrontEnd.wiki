@@ -11,6 +11,21 @@
   - https://42manito.com
 - dev (개발 중, 작업단위)
   - https://dev.42manito.com
+```
+               ver1.0            ver 1.1   ver 1.1.1
+main            o-----------------o---------o
+                |                 |         |
+hotfix          |                 |         o
+                |                 |
+dev ------------o-o-o-o-o-o-------o---o---o-------o------o
+                | | | | | |
+feat/? -o-o-o-o-o | | | | |
+                  | | | | |
+feat/?? -o-o-o-o--o . . . . 
+.                   . . . .
+.                   . . . .
+.                   . . . .
+```
 
 ## merge
 - 작업은 다음과 같이 진행합니다.
