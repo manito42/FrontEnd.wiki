@@ -22,7 +22,7 @@ hotfix          |                 |         o
 dev ------------o-o-o-o-o-o-------o---o---o-o-----o------o
                 | | | | | |                (sync)
 feat/? -o-o-o-o-o | | | | |
-                  | | | | |
+(fork repo)       | | | | |
 feat/?? -o-o-o-o--o . . . . 
 .                   . . . .
 .                   . . . .
