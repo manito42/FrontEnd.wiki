@@ -8,7 +8,9 @@
 - branch 명은 다음과 같이 설정합니다.
 - fix/작업내용-#이슈번호
 - main (배포)
+  - https://42manito.com
 - dev (개발 중, 작업단위)
+  - https://dev.42manito.com
 
 ## merge
 - 작업은 다음과 같이 진행합니다.
