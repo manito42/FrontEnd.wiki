@@ -14,13 +14,11 @@
 
 **Example**
 ```
-               ver1.0            ver 1.1   ver 1.1.1
+               ver1.0            ver 1.1   ver 1.2
 main            o-----------------o---------o
                 |                 |         |
-hotfix          |                 |         o
-                |                 |         |
 dev ------------o-o-o-o-o-o-------o---o---o-o-----o------o
-                | | | | | |                (sync)
+                | | | | | |                
 feat/? -o-o-o-o-o | | | | |
 (fork repo)       | | | | |
 feat/?? -o-o-o-o--o . . . . 
