@@ -1,6 +1,8 @@
 ## commit
 - commit 규칙은 다음과 같습니다.
 - [fix/feat/...]: 한국어로 변경사항
+  - [소문자]: xxx
+  - 이모지 생략합시다.
 
 ## branch
 - branch 명은 다음과 같이 설정합니다.
