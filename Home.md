@@ -26,7 +26,7 @@
 * tailwind, antd
 * yarn
 
-# CI/CD
+## CI/CD
 - Storybook
 - Github action
   - PR Commit 대상으로 Build 가 정상적으로 되는지 테스트합니다.
@@ -36,23 +36,23 @@
   - dev : https://dev.42manito.com
   - 접근 권한의 경우 @sungjpar 에게 문의
 
-# Script
+## Script
 `yarn run dev`
 `yarn run build`
 `yarn run start`
 
-# NextJS
+## NextJS
 - NextJS는 CSR, SSR, SSG를 지원하는 리엑트 기반 프레임 워크입니다.
 - 우리 서비스는 기본적인 구조로는 page route를 사용 중 입니다. NextJS 13버전에서 나온 App route는 아직 불안정하기도 하고 고려대상이 아직은 아닙니다.
 - 공식문서 링크: https://nextjs.org/docs
 
-# RTK
+## RTK
 - RTK를 사용하실땐 꼭 크롬 확장프로그램중에 redux devtools 를 사용하시는 걸 추천합니다.
   - 그 이유로는 chat를 보시면 현재 캐시되어있는 또는  store에 저장되어있는 개체들의 정보를 볼 수 있다는 점과 데이터가 디스패칭이 되는 시점을 돌려서 페이지의 렌더를 확인할 수 있다는 아주 큰 장점이 있습니다.
 - 다운로드 링크: https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=ko
 - 공식문서 링크: https://redux-toolkit.js.org/introduction/getting-started
 
-# 폴더구조
+## 폴더구조
 * src/로 시작하는 곳이 컴포넌트 및 ts코드들이 존재하는 곳이며, public/은 프로젝트 내에서 사용할 리소스(이미지 등)을 저장하는 곳입니다.
 * src/RTK 는 RTK Slice, RTK Query코드들이 존재하는 폴더입니다.
 * src/Types 는 프로젝트 내에서 사용할 각 데이터의 DTO가 존재하는 폴더입니다.
