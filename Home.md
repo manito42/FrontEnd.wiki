@@ -19,7 +19,7 @@
 ## ERD
 - https://www.erdcloud.com/d/L8n7bayanfnsxNkmm
 
-# Tech Requirement (Tech Stack)
+## Tech Requirement (Tech Stack)
 * Next.js
 * Typescript
 * RTK
